@@ -53,7 +53,7 @@ Click-to-play with the custom thumbnail. Not autoplay. Swapping hosts means chan
 
 ```
 npm install
-npm run dev        # http://localhost:3000
+npm run dev        # http://localhost:5000
 npm run build      # outputs /dist
 npm run preview    # serves the production build
 ```
@@ -63,7 +63,7 @@ Node 18+.
 ## Deploy to Replit
 
 1. Import the GitHub repo into Replit (Create Repl > Import from GitHub).
-2. Replit auto-detects Vite. If not, set Run = `npm run dev -- --host 0.0.0.0 --port 3000`.
+2. Replit auto-detects Vite. If not, set Run = `npm run dev`. The Vite config already binds host `0.0.0.0`, port `5000`, and allows `*.replit.dev` preview hosts.
 3. `npm install` runs automatically. If not: open Shell, run `npm install`.
 4. Open `src/data/jetset.js`. Set `LINKS.videoUrl`, `LINKS.bookingUrl`, `LINKS.analyticsEndpoint`.
 5. Replace `public/assets/video-thumb.jpg` and `public/assets/jetset-logo.svg`.
